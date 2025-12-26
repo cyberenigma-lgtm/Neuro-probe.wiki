@@ -16,11 +16,14 @@ Neuro-Probe is the world's first automated multi-emulator kernel analyzer. It ru
 #### Getting Started
 - **[Installation](Installation)** - Setup guide (No dependencies!)
 - **[Quick Start](Quick-Start)** - Run your first analysis in 30s
-- **[User Guide](User-Guide)** - Detailed CLI & GUI manual
+- **[CLI Guide](CLI-Guide)** - Command-line reference
+- **[GUI Guide](GUI-Guide)** - Graphical interface tutorial
+- **[Configuration](Configuration)** - Customizing paths and markers
 - **[Screenshots](Screenshots)** - Visual tour of features
 
 #### Technical
 - **[Architecture](Architecture)** - Internal design & modules
+- **[API Reference](API-Reference)** - For developers
 - **[Troubleshooting](Troubleshooting)** - Common solutions
 - **[FAQ](FAQ)** - Questions & Answers
 
@@ -52,11 +55,14 @@ Neuro-Probe es el primer analizador automático multi-emulador del mundo. Ejecut
 #### Empezando
 - **[Instalación](Installation)** - Guía de setup (¡Sin dependencias!)
 - **[Inicio Rápido](Quick-Start)** - Tu primer análisis en 30s
-- **[Guía de Usuario](User-Guide)** - Manual detallado CLI y GUI
+- **[Guía CLI](CLI-Guide)** - Referencia de línea de comandos
+- **[Guía GUI](GUI-Guide)** - Tutorial de interfaz gráfica
+- **[Configuración](Configuration)** - Personalizando rutas y marcadores
 - **[Capturas](Screenshots)** - Tour visual de funciones
 
 #### Técnico
 - **[Arquitectura](Architecture)** - Diseño interno y módulos
+- **[Referencia API](API-Reference)** - Para desarrolladores
 - **[Solución de Problemas](Troubleshooting)** - Soluciones comunes
 - **[FAQ](FAQ)** - Preguntas frecuentes
 
